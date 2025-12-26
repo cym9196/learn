@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"103rct6\startup_stm32f103xe.o"
+"103rct6\main.o"
+"103rct6\gpio.o"
+"103rct6\i2c.o"
+"103rct6\tim.o"
+"103rct6\stm32f1xx_it.o"
+"103rct6\stm32f1xx_hal_msp.o"
+"103rct6\stm32f1xx_hal_gpio_ex.o"
+"103rct6\stm32f1xx_hal_i2c.o"
+"103rct6\stm32f1xx_hal.o"
+"103rct6\stm32f1xx_hal_rcc.o"
+"103rct6\stm32f1xx_hal_rcc_ex.o"
+"103rct6\stm32f1xx_hal_gpio.o"
+"103rct6\stm32f1xx_hal_dma.o"
+"103rct6\stm32f1xx_hal_cortex.o"
+"103rct6\stm32f1xx_hal_pwr.o"
+"103rct6\stm32f1xx_hal_flash.o"
+"103rct6\stm32f1xx_hal_flash_ex.o"
+"103rct6\stm32f1xx_hal_exti.o"
+"103rct6\stm32f1xx_hal_tim.o"
+"103rct6\stm32f1xx_hal_tim_ex.o"
+"103rct6\system_stm32f1xx.o"
+"103rct6\oled.o"
+--strict --scatter "103rct6\103rct6.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "103rct6.map" -o 103rct6\103rct6.axf
